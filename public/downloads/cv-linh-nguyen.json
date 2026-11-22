@@ -323,6 +323,39 @@
         "automation"
       ],
       "url": "https://github.com/linhng1993/universal-ai-architect-blueprint"
+    },
+    {
+      "title": "visual-learn",
+      "description": "A Claude skill that turns notes into one-screen, phone-friendly visual review pages with built-in self-tests.",
+      "tags": [
+        "AI"
+      ],
+      "slug": "visual-learn",
+      "status": "Personal project",
+      "body": "visual-learn is a Claude skill that turns study material into a phone-first visual review page. It picks the layout that fits the content (mind map, flow, table, sentence strip or tiles), adds a \"my mistakes → fix\" section and ends with a tap-to-reveal self-test.\n\nIt is built for visual learners. Short labels and one colour per meaning keep each page light, and every project gets a hub that tracks progress.\n\nThe screenshots come from my own German B1 (ÖIF) exam prep. I gave the skill my study notes (verb rules, speaking topics) and my own mistakes. It returned one page per topic, all linked from a hub.",
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "url": "https://github.com/linhng1993/visualization"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "cheat-sheet.png",
+          "alt": "Cheat sheet page with a colour-coded German verb table",
+          "caption": "From my verb rules: a cheat sheet with one colour per meaning"
+        },
+        {
+          "image": "mind-map.png",
+          "alt": "Mind map page with tick boxes for German speaking practice",
+          "caption": "From my speaking topics: a mind map with tap-to-tick sentences"
+        },
+        {
+          "image": "hub.png",
+          "alt": "Hub page listing four study pages",
+          "caption": "The hub: one page = one chunk"
+        }
+      ]
     }
   ]
 }
