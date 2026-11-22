@@ -4,6 +4,8 @@ import Base from '../../layouts/Base.astro';
 import { projects, type Project } from '../../data/cv';
 import { projectImage } from '../../lib/project-images';
 import { url } from '../../lib/url';
+import CaseStudy from '../../components/CaseStudy.astro';
+import { caseStudies } from '../../data/case-studies';
 
 export function getStaticPaths() {
   const pages = projects.filter((p) => p.slug);
@@ -33,6 +35,8 @@ const hasLinks = (p.links?.length ?? 0) > 0 || !!p.thesis;
       {paras.length > 0 && (
         <div class="prose">{paras.map((t) => <p>{t}</p>)}</div>
       )}
+
+      {caseStudies[slug] && <CaseStudy study={caseStudies[slug]} />}
 
       {p.youtubeId && (
         <p><a href={`https://www.youtube.com/watch?v=${p.youtubeId}`} rel="noopener noreferrer">Watch on YouTube<span aria-hidden="true"> →</span></a></p>

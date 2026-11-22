@@ -313,7 +313,16 @@
         "AI"
       ],
       "featured": true,
-      "url": "https://github.com/linhng1993/personal-site"
+      "slug": "this-site",
+      "status": "Personal project",
+      "summary": "A visual case study: the architecture, tools and decisions behind this CV and portfolio site.",
+      "body": "I wanted a live CV that tells my story, not a list of dates. It had to impress a reader in a minute, work on a phone, and show what I can contribute.\n\nIt also had to be easy to keep current. If updating it feels like a chore, it goes stale. So one data file feeds every page and every download.\n\nI built it in small steps with Claude as my team. I decided and reviewed each step.",
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "url": "https://github.com/linhng1993/personal-site"
+        }
+      ]
     },
     {
       "title": "Universal Architect",
@@ -322,7 +331,16 @@
         "AI",
         "automation"
       ],
-      "url": "https://github.com/linhng1993/universal-ai-architect-blueprint"
+      "slug": "universal-architect",
+      "status": "Personal project",
+      "summary": "A visual case study: the blueprint I use to run AI projects across many short chats, with saved state and handoffs.",
+      "body": "AI chats forget. Long chats get expensive and drift. Universal Architect is the blueprint I built to fix that.\n\nEach project gets a small set of files: rules, a state file, milestone specs and handoff notes. Every chat does one task, saves where it stopped, and the next chat starts from those files.\n\nI use it to build this site. It saves tokens, costs less and avoids repeating work.",
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "url": "https://github.com/linhng1993/universal-ai-architect-blueprint"
+        }
+      ]
     },
     {
       "title": "visual-learn",
